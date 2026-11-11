@@ -1,1 +1,86 @@
-/*Add CSS styles here*/
+/* Portfolio Site Stylesheet, Joseph Kowalczyk, 2026 */
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: Bahnschrift, "Segoe UI", sans-serif;
+}
+
+hr {
+  color: #333333;
+}
+
+.navbar ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  background-color: #333333;
+  display: flex;
+}
+
+.navbar ul li a, .navbar #name {
+  display: block;
+  color: white;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+.navbar ul li a:hover {
+  background-color: #111111;
+}
+
+.button {
+  background-color: #333333;
+	border: none;
+	color: white;
+	padding: 10px 20px;
+	text-align: center;
+	text-decoration: none;
+	display: inline-block;
+	font-size: 16px;
+	margin: 4px 2px;
+	cursor: pointer;
+	border-radius: 4px;
+}
+
+.button:hover {
+  background-color: #111111;
+}
+
+#aboutme, #portfolio, #contact {
+  background: #f3f6f5;
+  padding: 2rem;
+  border-radius: 12px;
+}
+
+#home {
+  background: #f3f6f5;
+  padding: 2rem;
+  border-radius: 12px;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  margin: 1rem 0 2rem;
+}
+
+.project-card {
+  background: white;
+  border-top: 4px solid #2d97be;
+  border-radius: 8px;
+  padding: 1.25rem;
+  box-shadow: 0 3px 12px rgb(0 0 0 / 10%);
+}
+
+.project-card p {
+  width: auto;
+  line-height: 1.6;
+}
+
+.project-card h3 {
+  margin-top: 0;
+}
