@@ -1,7 +1,12 @@
 /* Portfolio Site Stylesheet, Joseph Kowalczyk, 2026 */
 
+/* General styling start */
+
 body {
+  margin: 0;
   font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #111111;
+  color: white
 }
 
 h1, h2, h3, h4, h5, h6 {
@@ -20,6 +25,12 @@ hr {
   display: flex;
 }
 
+@media (max-width: 700px) {
+  .navbar ul {
+    overflow-x: auto;
+  }
+}
+
 .navbar ul li a, .navbar #name {
   display: block;
   color: white;
@@ -28,12 +39,19 @@ hr {
 }
 
 .navbar ul li a:hover {
+  color: #2d97be;
   background-color: #111111;
+}
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
 }
 
 .button {
   background-color: #333333;
-	border: none;
+	border: 1px solid transparent;
 	color: white;
 	padding: 10px 20px;
 	text-align: center;
@@ -43,22 +61,60 @@ hr {
 	margin: 4px 2px;
 	cursor: pointer;
 	border-radius: 4px;
+  transition: background-color 180ms ease, border-color 180ms ease;
 }
 
 .button:hover {
   background-color: #111111;
+  border-color: #2d97be
 }
 
-#aboutme, #portfolio, #contact {
-  background: #f3f6f5;
-  padding: 2rem;
-  border-radius: 12px;
+.main {
+  width: min(90%, 1100px);
+  margin-inline: auto;
+}
+
+/* General styling end */
+
+/* spacing to ensure navbar doesn't cover section header */
+#portfolio, #contact {
+  scroll-margin-top: 60px;
+}
+
+.section-header {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #2d97be;
+  margin-bottom: 2rem;
+}
+
+.section-header::after { /* Line after section header*/
+  content: "";
+  flex: 1; /* Takes up all remaining width */
+  height: 1px; /* Thickness of the line */
+  background-color: #d1d5db; /* Color of the line */
 }
 
 #home {
-  background: #f3f6f5;
-  padding: 2rem;
-  border-radius: 12px;
+  height: 100vh;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+#home img {
+  width: 180px;
+  border-radius: 50%;
+  border: 2px solid #2d97be;
+  box-shadow: 0 3px 12px #164d61;
+
 }
 
 .project-grid {
@@ -69,11 +125,15 @@ hr {
 }
 
 .project-card {
-  background: white;
-  border-top: 4px solid #2d97be;
-  border-radius: 8px;
+  border: 1px solid #444444;
+  border-radius: 6px;
   padding: 1.25rem;
-  box-shadow: 0 3px 12px rgb(0 0 0 / 10%);
+  transition: border 180ms ease, box-shadow 180ms ease;
+}
+
+.project-card:hover {
+  border: 1px solid #2d97be;
+  box-shadow: 0 3px 12px #164d61;
 }
 
 .project-card p {
@@ -83,4 +143,10 @@ hr {
 
 .project-card h3 {
   margin-top: 0;
+}
+
+.project-card img {
+  display: block;
+  width: 100%;
+  height: auto
 }

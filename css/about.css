@@ -1,0 +1,139 @@
+/* Portfolio Site About Me Stylesheet, Joseph Kowalczyk, 2026 */
+/* General styling start */
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #111111;
+  color: white
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: Bahnschrift, "Segoe UI", sans-serif;
+}
+
+hr {
+  color: #333333;
+}
+
+.navbar ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  background-color: #333333;
+  display: flex;
+}
+
+@media (max-width: 700px) {
+  .navbar ul {
+    overflow-x: auto;
+  }
+}
+
+.navbar ul li a, .navbar #name {
+  display: block;
+  color: white;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+.navbar ul li a:hover {
+  background-color: #111111;
+}
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.button {
+  background-color: #333333;
+	border: 1px solid transparent;
+	color: white;
+	padding: 10px 20px;
+	text-align: center;
+	text-decoration: none;
+	display: inline-block;
+	font-size: 16px;
+	margin: 4px 2px;
+	cursor: pointer;
+	border-radius: 4px;
+  transition: background-color 180ms ease, border-color 180ms ease;
+}
+
+.button:hover {
+  background-color: #111111;
+  border-color: #2d97be
+}
+
+.main {
+  width: min(90%, 1100px);
+  margin-inline: auto;
+}
+
+/* General styling end */
+
+/* About Me Banner */
+.about-banner {
+  height: 25vh;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+/* About Me Grid */
+.about-grid {
+  display: grid;
+  grid-template-columns: minmax(220px, 0.8fr) minmax(0, 1.8fr);
+  gap: 24px;
+  align-items: stretch;
+}
+
+.profile-col {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-width: 0;
+}
+
+.profile-avatar {
+  display: block;
+  width: min(100%, 260px);
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 50%;
+  align-self: center;
+}
+
+.profile-card,
+.bio-card {
+  box-sizing: border-box;
+  padding: 24px;
+  background-color: #1b1b1b;
+  border: 1px solid #333333;
+  border-radius: 10px;
+}
+
+.profile-card {
+  flex: 1;
+}
+
+.bio-col {
+  display: flex;
+  min-width: 0;
+}
+
+.bio-card {
+  flex: 1;
+}
+
+/* Stack the columns on smaller screens */
+@media (max-width: 700px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+}

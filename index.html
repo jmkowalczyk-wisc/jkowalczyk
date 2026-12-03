@@ -3,7 +3,7 @@
     <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width">
-            <title>Joseph Kowalczyk's Portfolio</title>
+            <title>Joseph Kowalczyk's Site</title>
         <link rel="stylesheet" href="css/style.css">
     </head>
 
@@ -12,9 +12,11 @@
          <div class="navbar">
             <ul>
                 <li><a href="#home">Home</a></li>
-                <li><a href="#aboutme">About me</a></li>
                 <li><a href="#portfolio">Portfolio</a></li>
                 <li><a href="#contact">Contact</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a target="_blank" href="https://www.linkedin.com/in/joseph-kowalczyk-30ab63302">LinkedIn</a></li>
                 <li id="name" style="margin-left:auto">Joseph Kowalczyk</li>
             </ul>
          </div>
@@ -22,27 +24,27 @@
         <!-- Main page content -->
          <div class="main">
             <div id="home">
-                <h1>Hi, I'm Joe!</p>
-                <h2>GIS and Cartography Master's Graduate</p>
-                <p>description text, there's text here! that's neat!</p>
-                <a target="_blank" href="https://drive.google.com/file/d/1gDC6BrCJAQG6dHa72lUKzir-ASB6b2mc/view?usp=sharing" class="button">My Resume</a>
+                <img src="img/me.png">
+                <h1>Joseph Kowalczyk</h1>
+                <h2>GIS and Cartography</h2>
+                <p>M.S. of GIS & Cartography, B.A. of Data Science</p>
+                <a href="#portfolio" class="button">My Projects</a>
+                <a href="about.html" class="button">About Me</a>
             </div>
-        <hr>
             <div id="aboutme">
-                <h2>About Me</h2>
+                <h2 class="section-header">About Me</h2>
                     <p>
-                        I will be graduating from UW-Madison's GIS and Cartography program soon! I also have prior data science experience via Carthage College's Data Science program!
+                        Hello! I'm Joe, and I have a broad range of experience in GIS analysis and web design work, including HTML, CSS, and Javascript, including the Leaflet and d3 libraries.
                     </p>
                     <p>
                         I aspire to start a career as a Geospatial Analyst or a similar role that would involve my interests in both GIS and Data Science. My specific interests involve environmental and socioeconomic data, along with spatial analysis and utilizing deep learning with geospatial data.
                     </p>
             </div>
-        <hr>
-            <div class="project-grid" id="portfolio">
-                <h2>Portfolio</h2>
+            <h2 id="portfolio" class="section-header">Portfolio</h2>
+            <div class="project-grid">
                     <article class="project-card">
                     <h3>WI Public Transit Reachability Explorer</h3>
-                        <p><strong>This project is currently a work in progress.</strong></p>
+                        <img src="img/wi-reachability.png">
                         <p>
                             This project is my most recent work in my Master's program at UW-Madison, and serves as my capstone project. 
                             With this site, I hoped to make the insights accessible via walk-time isochrones, a 
@@ -55,6 +57,7 @@
                     </article>
                     <article class="project-card">
                     <h3>Bordner Survey Viewer</h3>
+                        <img src="img/bordner-survey.png">
                         <p>
                             Over Summer 2025, I was brought on as a summer intern at the Wisconsin State Cartographers' 
                             Office to work on an update to their Bordner Coastal Survey Explorer. The update involved 
@@ -64,10 +67,11 @@
                             of the Capital Area Regional Planning Commission across various points of development.
                         </p>
                         <a target="_blank" href="https://uw-mad.maps.arcgis.com/apps/instant/sidebar/index.html?appid=00b90467ef684bd5961bc34fe76ff519" class="button">Viewer Link</a>
-                        <a target="_blank" href="https://www.sco.wisc.edu/2025/10/08/say-hello-to-the-bordner-survey-viewer/" class="button">Bordner Survey Viewer Article</a>
+                        <a target="_blank" href="https://www.sco.wisc.edu/2025/10/08/say-hello-to-the-bordner-survey-viewer/" class="button">SCO Article</a>
                     </article>
                     <article class="project-card">
                     <h3>Industrial Brownfield Excavation Analysis</h3>
+                        <img src="img/brownfield-cleanup.png">
                         <p>
                             The overall goal of this project was to work with a dataset containing concentrations 
                             of pollutants, namely PCBs and metals, to create multiple visualizations, including a 
@@ -76,11 +80,12 @@
                             addition, we used techniques such as spatial interpolation to develop a map detailing the 
                             overall change in elevation, allowing us to calculate a total volume of removed material.
                         </p>
-                        <a target="_blank" href="https://drive.google.com/file/d/1CZe1FHGAL9VKYBLGyTvRpAhrN9sJef8N/view?usp=sharing" class="button">Project Presentation</a>
+                        <a target="_blank" href="https://drive.google.com/file/d/1CZe1FHGAL9VKYBLGyTvRpAhrN9sJef8N/view?usp=sharing" class="button">Presentation</a>
                         <a target="_blank" href="https://drive.google.com/file/d/1qPBLSEJ1ZzqSQBEar1cX9gVEr5_uzWcz/view?usp=sharing" class="button">Technical Notes</a>
                     </article>
                     <article class="project-card">
                     <h3>Vehicle Detection with Deep Learning and Image Analysis</h3>
+                        <img src="img/vehicle-detection.png">
                         <p>
                             This project was shared between a partner and myself as the first project in my Applied 
                             Projects in GIS course. The overall goal of the project was to utilize deep learning to 
@@ -92,14 +97,13 @@
                             This project was active in late 2023, and deep learning tools have likely advanced much more 
                             by now.
                         </p>
-                        <a target="_blank" href="https://drive.google.com/file/d/1wkIMzta-WgRNMD3XmTA2tiQh_9u4M_24/view?usp=sharing" class="button">Project Presentation</a>
+                        <a target="_blank" href="https://drive.google.com/file/d/1wkIMzta-WgRNMD3XmTA2tiQh_9u4M_24/view?usp=sharing" class="button">Presentation</a>
                         <a target="_blank" href="https://drive.google.com/file/d/1H-jpuVdNYB9q1wekavz_ksmZeyStnOmE/view?usp=sharing" class="button">Technical Notes</a>
                     </article>
             </div>
-        <hr>
             <div id="contact">
-                <h2>Contact</h2>
-                The best way to reach me is via email at jkowalczyk2020@gmail.com.
+                <h2 class="section-header">Contact</h2>
+                <p>The best way to reach me is via email at jkowalczyk2020@gmail.com.</p>
             </div>
          </div>
         <script type="text/javascript" src="js/main.js"></script>
