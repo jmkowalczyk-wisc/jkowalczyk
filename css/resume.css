@@ -93,9 +93,11 @@ hr {
 }
 
 .resume-card {
-  border: 1px solid #444;
-  border-radius: 6px;
-  padding: 1.25rem;
+  box-sizing: border-box;
+  padding: 24px;
+  background-color: #1b1b1b;
+  border: 1px solid #333333;
+  border-radius: 10px;
   transition: border 180ms ease, box-shadow 180ms ease;
 }
 
@@ -119,4 +121,20 @@ hr {
 .resume-card h4, .resume-card h5, .resume-card ul, .resume-card p {
   margin-top: 0.5rem;
   margin-bottom: 0.5rem;
+}
+
+/* unordered list dot color */
+.resume-card ul li {
+  color: #2d97be;
+  list-style-type: disc;
+}
+
+.resume-card ul li span {
+  color: #fff;
+}
+
+@media (max-width: 700px) {
+  .resume-grid {
+    grid-template-columns: 1fr;
+  }
 }

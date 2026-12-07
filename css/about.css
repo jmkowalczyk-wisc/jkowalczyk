@@ -68,6 +68,7 @@ hr {
 }
 
 .main {
+  height: 100vh;
   width: min(90%, 1100px);
   margin-inline: auto;
 }
@@ -101,6 +102,8 @@ hr {
 }
 
 .profile-avatar {
+  border: 2px solid #2d97be;
+  box-shadow: 0 3px 12px #164d61;
   display: block;
   width: min(100%, 260px);
   aspect-ratio: 1;
@@ -109,10 +112,31 @@ hr {
   align-self: center;
 }
 
-.profile-card,
+.profile-card {
+box-sizing: border-box;
+  padding: 24px;
+  background-color: #1b1b1b;
+  border: 1px solid #333333;
+  border-radius: 10px;
+}
+
+.profile-card h3 {
+  margin: 0.5rem 0.5rem 0.3rem
+}
+
+.profile-card h4, .profile-card p {
+  margin: 0.5rem
+}
+
+.profile-card #profile-sub {
+  font-style: italic;
+  color:#aaa;
+  margin: 0.25rem 0.5rem 0.5rem
+}
+
 .bio-card {
   box-sizing: border-box;
-  padding: 24px;
+  padding: 24px 48px 24px;
   background-color: #1b1b1b;
   border: 1px solid #333333;
   border-radius: 10px;
@@ -131,7 +155,6 @@ hr {
   flex: 1;
 }
 
-/* Stack the columns on smaller screens */
 @media (max-width: 700px) {
   .about-grid {
     grid-template-columns: 1fr;

@@ -119,15 +119,17 @@ hr {
 
 .project-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
   gap: 2rem;
   margin: 1rem 0 2rem;
 }
 
 .project-card {
-  border: 1px solid #444444;
-  border-radius: 6px;
-  padding: 1.25rem;
+  box-sizing: border-box;
+  padding: 24px;
+  background-color: #1b1b1b;
+  border: 1px solid #333333;
+  border-radius: 10px;
   transition: border 180ms ease, box-shadow 180ms ease;
 }
 
@@ -149,4 +151,21 @@ hr {
   display: block;
   width: 100%;
   height: auto
+}
+
+.project-card a {
+  display: block;
+  width: fit-content;
+  margin-inline: auto;
+}
+
+#contact {
+  background-color: #1b1b1b;
+  height: 25vh;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
 }
